@@ -33,6 +33,8 @@ Feel free to join this project — [OSINT For Countries V2.0](https://github.com
 - [GISA — Gewerbeinformationssystem Austria (Trade Register)](https://www.gisa.gv.at/) — nationwide register of trade licences (since 2015), including sole traders not in the Firmenbuch. *Lang: DE.*
 - [FMA — Company Database (Financial Market Authority)](https://www.fma.gv.at/en/search-company-database/) — banks, insurers, investment firms and other supervised or registered entities. *Lang: DE, EN.*
 - [Firmenatlas](https://www.firmenatlas.com/) — free access to Firmenbuch data: companies and linked persons, functions, shareholdings and annual accounts; changes and insolvencies. *Lang: DE.*
+
+- [firmenbuchdaten.at](https://firmenbuchdaten.at/?lang=en) — free access to Firmenbuch open data (Ministry of Justice, CC BY 4.0): companies, officers, annual accounts with key figures, filing dates against the § 277 UGB deadline, insolvency edicts; API and MCP access. *Lang: DE, EN.*
 - [Lobbying- und Interessenvertretungs-Register (Lobbying Register)](https://lobbyreg.justiz.gv.at/) — Ministry of Justice register of lobbying companies, lobbyists and interest groups. *Lang: DE.*
 - [Compass](https://compass.at/de) — commercial business information provider since 1867: company, trade, land register and compliance data; mostly paid. *Lang: DE.*
 - [North Data](https://www.northdata.com/) — North Data covers company data in Austria as part of its XL package, which includes comprehensive information on companies, key persons, and financials. *Lang: EN, DE, FR.*
